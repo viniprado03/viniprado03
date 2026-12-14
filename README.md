@@ -13,11 +13,11 @@ Atualmente desenvolvo projetos próprios e acadêmicos para transformar o que es
 
 ## 🚀 Projetos em destaque
 
-### 🎵 CifraLab
-Aplicação web para organização, padronização, transposição e gerenciamento de cifras, desenvolvida a partir de uma necessidade real encontrada no contexto musical.
+### 🎸 CifraLab | Organização de cifras
+Criei o CifraLab porque, como músico, queria um jeito melhor de organizar minhas cifras. O projeto trabalha com padronização de cifras e acordes, integração via API e armazenamento no PostgreSQL.
 
-### 🛡️ SIA 2.0
-Sistema para gerenciamento de incidentes de segurança, desenvolvido com foco em regras de negócio, modelagem de dados e estruturação de banco de dados.
+### 📋 SIA 2.0 | Gestão de encontros
+Projeto de gestão de participantes, equipes e encontros. Trabalhei com modelagem de dados no PostgreSQL, regras de negócio e controle de acesso.
 
 ### 🥊 Boxing Timer
 Aplicação web para gerenciamento de treinos de combate, desenvolvida para praticar JavaScript, manipulação do DOM e lógica de temporização.
