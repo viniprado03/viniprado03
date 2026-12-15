@@ -9,7 +9,7 @@ caminho e já virou inspiração para um dos meus projetos.
 
 ## Projetos em destaque
 
-### 🌎 Dados sísmicos com USGS
+### Dados sísmicos com USGS
 
 Projeto de estudo com dados de terremotos carregados e validados
 no PostgreSQL. Foram 10.383 eventos, com 10.383 IDs únicos e uma
@@ -17,19 +17,19 @@ magnitude nula identificada.
 
 Próximas etapas: ingestão com Python e integração com AWS.
 
-### 🎵 CifraLab
+### CifraLab
 
 Aplicação web para organizar, padronizar, transpor e gerenciar
 cifras. O projeto nasceu de uma necessidade que encontrei como músico.
 
-### 📋 SIA 2.0
+### SIA 2.0
 
 Sistema de gestão de encontros, desenvolvido com atenção às regras
 de negócio, à modelagem de dados e à estruturação do banco de dados.
 
 ## Tecnologias
 
-Python · SQL · PostgreSQL · TypeScript · JavaScript · Git · GitHub
+Python · SQL · PostgreSQL · React · TypeScript · JavaScript · Git · GitHub
 
 ## Contato
 
