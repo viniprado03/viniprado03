@@ -1,31 +1,36 @@
 # Olá, eu sou o Vinicius 👋
 
-Estudante de Engenharia de Software na Universidade Católica de Brasília.
+Estudo Engenharia de Software na Universidade Católica de Brasília
+e estou direcionando meus estudos para Engenharia de Dados.
 
-Atualmente desenvolvo projetos próprios e acadêmicos para transformar o que estudo em soluções práticas, com foco em desenvolvimento de software, Python, SQL, bancos de dados e desenvolvimento web.
+Gosto de transformar o que aprendo em projetos práticos, explorando
+Python, SQL e bancos de dados. A música também faz parte desse
+caminho e já virou inspiração para um dos meus projetos.
 
-## 👨‍💻 Atualmente
+## Projetos em destaque
 
-- 🎵 Desenvolvendo o CifraLab
-- 🐍 Aprofundando meus conhecimentos em Python e lógica de programação
-- 🗄️ Aprofundando meus conhecimentos em SQL e bancos de dados
-- 🎓 Cursando Engenharia de Software
+### 🌎 Dados sísmicos com USGS
 
-## 🚀 Projetos em destaque
+Projeto de estudo com dados de terremotos carregados e validados
+no PostgreSQL. Foram 10.383 eventos, com 10.383 IDs únicos e uma
+magnitude nula identificada.
 
-### 🎸 CifraLab | Organização de cifras
-Criei o CifraLab porque, como músico, queria um jeito melhor de organizar minhas cifras. O projeto trabalha com padronização de cifras e acordes, integração via API e armazenamento no PostgreSQL.
+Próximas etapas: ingestão com Python e integração com AWS.
 
-### 📋 SIA 2.0 | Gestão de encontros
-Projeto de gestão de participantes, equipes e encontros. Trabalhei com modelagem de dados no PostgreSQL, regras de negócio e controle de acesso.
+### 🎵 CifraLab
 
-### 🥊 Boxing Timer
-Aplicação web para gerenciamento de treinos de combate, desenvolvida para praticar JavaScript, manipulação do DOM e lógica de temporização.
+Aplicação web para organizar, padronizar, transpor e gerenciar
+cifras. O projeto nasceu de uma necessidade que encontrei como músico.
 
-## 🛠️ Tecnologias
+### 📋 SIA 2.0
 
-Python • SQL • TypeScript • JavaScript • Git • GitHub
+Sistema de gestão de encontros, desenvolvido com atenção às regras
+de negócio, à modelagem de dados e à estruturação do banco de dados.
 
-## 📫 Contato
+## Tecnologias
 
-[LinkedIn](https://www.linkedin.com/in/viniprado2/) • [E-mail](viniciusprado99@gmail.com)
+Python · SQL · PostgreSQL · TypeScript · JavaScript · Git · GitHub
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/viniprado2)
